@@ -1,44 +1,63 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Creative Studio 🌷</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="hero">
-    <h1>🌷 The Creative Studio</h1>
-    <p>A little place for BIG imagination.</p>
-  </header>
+ box-sizing: border-box;
+}
 
-  <nav>
-    <button onclick="showHome()">Home</button>
-    <button onclick="openStudio('drawing')">Drawing</button>
-    <button onclick="openStudio('painting')">Painting</button>
-    <button onclick="openStudio('character')">Characters</button>
-    <button onclick="openStudio('gallery')">Gallery</button>
-    <button onclick="openStudio('craft')">Crafts</button>
-    <button onclick="openStudio('pattern')">Patterns</button>
-  </nav>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff5fa;
+  color: #59465c;
+}
 
-  <main>
-    <section id="home">
-      <h2>Welcome, Artist! ✨</h2>
-      <p>Choose a studio and let your imagination bloom.</p>
-      <div id="studios" class="studio-grid"></div>
-    </section>
+header {
+  text-align: center;
+  padding: 35px 15px;
+  background: #f8dced;
+}
 
-    <section id="workspace" hidden>
-      <button onclick="showHome()">← Back to studios</button>
-      <h2 id="studio-title"></h2>
-      <div id="studio-content"></div>
-    </section>
-  </main>
+h1 {
+  font-size: 36px;
+}
 
-  <script src="script.js"></script>
-</body>
-</html>
+.studio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 25px;
+}
 
+.studio-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 12px #e8cddd;
+  cursor: pointer;
+}
 
+.studio-card:hover {
+  transform: translateY(-5px);
+}
 
+button {
+  background: #e8b9d6;
+  color: #59465c;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+canvas {
+  background: white;
+  border: 2px solid #e8b9d6;
+  border-radius: 12px;
+  max-width: 100%;
+  touch-action: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+  
+ 
