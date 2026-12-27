@@ -3,21 +3,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Creative Studio</title>
+  <title>The Creative Studio 🌷</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
+  <header class="hero">
     <h1>🌷 The Creative Studio</h1>
-    <p>Your little world of imagination</p>
+    <p>A little place for BIG imagination.</p>
   </header>
 
+  <nav>
+    <button onclick="showHome()">Home</button>
+    <button onclick="openStudio('drawing')">Drawing</button>
+    <button onclick="openStudio('painting')">Painting</button>
+    <button onclick="openStudio('character')">Characters</button>
+    <button onclick="openStudio('gallery')">Gallery</button>
+    <button onclick="openStudio('craft')">Crafts</button>
+    <button onclick="openStudio('pattern')">Patterns</button>
+  </nav>
+
   <main>
-    <h2>Welcome, Artist! ✨</h2>
-    <p>What would you like to create today?</p>
-    <section id="studios"></section>
+    <section id="home">
+      <h2>Welcome, Artist! ✨</h2>
+      <p>Choose a studio and let your imagination bloom.</p>
+      <div id="studios" class="studio-grid"></div>
+    </section>
+
+    <section id="workspace" hidden>
+      <button onclick="showHome()">← Back to studios</button>
+      <h2 id="studio-title"></h2>
+      <div id="studio-content"></div>
+    </section>
   </main>
 
   <script src="script.js"></script>
 </body>
 </html>
+ 
