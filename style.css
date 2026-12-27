@@ -1,0 +1,55 @@
+box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', sans-serif;
+  background: #fff5fa;
+  color: #66516b;
+}
+
+header {
+  text-align: center;
+  padding: 45px 20px;
+  background: linear-gradient(135deg, #ffd9ec, #e8dcff);
+  border-radius: 0 0 35px 35px;
+}
+
+header h1 {
+  font-size: 38px;
+  margin: 0 0 12px;
+}
+
+header p {
+  font-size: 17px;
+}
+
+main {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+main h2 {
+  color: #bd79a5;
+  font-size: 30px;
+}
+
+#studios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 35px auto;
+}
+
+.studio-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 25px;
+  box-shadow: 0 5px 18px #e8cddd;
+  transition: transform 0.2s;
+}
+
+.studio-card:hover {
+  transform: translateY(-5px);
+}
